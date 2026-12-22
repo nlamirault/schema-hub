@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.13.1](https://github.com/nlamirault/schema-hub/compare/schema-hub-v1.13.0...schema-hub-v1.13.1) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency astro to v7.5.3 ([#624](https://github.com/nlamirault/schema-hub/issues/624)) ([fe5363e](https://github.com/nlamirault/schema-hub/commit/fe5363e76e1ffd79a8a6216921195583c02f3856))
+
+
+### 🚨 Maintenance
+
+* **deps:** update dependency aws-controllers-k8s/cloudtrail-controller to v1.10.0 ([#625](https://github.com/nlamirault/schema-hub/issues/625)) ([6006fcc](https://github.com/nlamirault/schema-hub/commit/6006fcc7ac91f2119515ff5d666c9840df719fe9))
+* **deps:** update dependency aws-controllers-k8s/cloudwatch-controller to v1.12.0 ([#626](https://github.com/nlamirault/schema-hub/issues/626)) ([ca85f50](https://github.com/nlamirault/schema-hub/commit/ca85f508a68e71fcab250e47ef3140b471f1ace4))
+* **deps:** update dependency aws-controllers-k8s/cloudwatchlogs-controller to v1.11.0 ([#627](https://github.com/nlamirault/schema-hub/issues/627)) ([8ea32a9](https://github.com/nlamirault/schema-hub/commit/8ea32a92b3c17d6775890b677901c2dd4a00e2d8))
+* **deps:** update dependency aws-controllers-k8s/dynamodb-controller to v1.16.0 ([#628](https://github.com/nlamirault/schema-hub/issues/628)) ([8485959](https://github.com/nlamirault/schema-hub/commit/84859596f71d387926abb154a572e9827d240e05))
+* **deps:** update dependency aws-controllers-k8s/ec2-controller to v1.25.0 ([#629](https://github.com/nlamirault/schema-hub/issues/629)) ([15798f8](https://github.com/nlamirault/schema-hub/commit/15798f89995c3c5e7df94729213f0e2ef0b1a2f0))
+* **deps:** update dependency aws-controllers-k8s/ecr-controller to v1.12.0 ([#630](https://github.com/nlamirault/schema-hub/issues/630)) ([eae36f1](https://github.com/nlamirault/schema-hub/commit/eae36f14e10b7408442461aac72d0bcf31b1988e))
+
 ## [1.13.0](https://github.com/nlamirault/schema-hub/compare/schema-hub-v1.12.0...schema-hub-v1.13.0) (2026-11-15)
 
 
