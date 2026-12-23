@@ -10,7 +10,7 @@ export FILES=(
 )
 
 # renovate: datasource=github-tags depName=argoproj/argo-events
-export VERSION=1.9.11
+export VERSION=1.9.14
 
 function generate_url {
   local crd_file=$1
